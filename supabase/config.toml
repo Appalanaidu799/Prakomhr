@@ -1,0 +1,6 @@
+# Configure with your fresh Supabase project reference when using Supabase CLI locally.
+project_id = ""
+
+[auth]
+enable_signup = false
+enable_anonymous_sign_ins = false

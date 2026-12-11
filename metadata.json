@@ -1,0 +1,8 @@
+{
+  "name": "PRAKOM AI Recruitment Management System",
+  "description": "Private AI-powered recruitment and applicant tracking system for PRAKOM using Supabase and Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

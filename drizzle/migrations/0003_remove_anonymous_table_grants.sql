@@ -1,0 +1,1 @@
+REVOKE ALL ON public.profiles, public.user_roles, public.jobs, public.applications, public.shortlisted_candidates FROM anon;

@@ -1,0 +1,1 @@
+CREATE POLICY admin_document_read ON storage.objects FOR SELECT TO authenticated USING (bucket_id IN ('resumes', 'job-descriptions') AND (select public.is_authorized_admin()));
